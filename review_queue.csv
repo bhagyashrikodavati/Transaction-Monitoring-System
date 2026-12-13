@@ -1,0 +1,13 @@
+transaction_id,customer_id,amount,reason,priority
+T103,C103,50103.0,Large Transaction,Medium
+T104,C104,50104.0,Large Transaction,Medium
+T105,C105,50105.0,Large Transaction,Medium
+T097,C200,1000.0,Repeated Transactions,Medium
+T098,C200,1000.0,Repeated Transactions,Medium
+T099,C200,1000.0,Repeated Transactions,Medium
+T100,C201,2000.0,Repeated Transactions,High
+T101,C201,2000.0,Repeated Transactions,High
+T102,C201,2000.0,Repeated Transactions,High
+T100,C201,2000.0,Multiple Failed Transactions,High
+T101,C201,2000.0,Multiple Failed Transactions,High
+T102,C201,2000.0,Multiple Failed Transactions,High
